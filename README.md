@@ -11,7 +11,7 @@ Total Revenue: £742K
 
 Rolling 3M Revenue: £536K
 
-On-Time Performance: 87%
+On-Time Performance
 
 MoM Growth: 34%
 
@@ -22,7 +22,7 @@ Station Performance: London Kings Cross is the top-performing station by revenue
 
 Payment Trends: Credit Cards remain the most popular payment method at roughly 63%.
 
-Reliability: The majority of journeys (76%) are on time, with "Delayed" and "Cancelled" statuses clearly visualized for further investigation.
+Reliability: The majority of journeys are on time, with "Delayed" and "Cancelled" statuses clearly visualized for further investigation.
 
 📩 Contact Information
 Mohamed Nabil AI Automation & Data Analyst
